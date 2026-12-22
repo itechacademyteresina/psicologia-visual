@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Pagamento recebido | Psicologia Visual</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#f3f7f6;color:#16202e;line-height:1.55;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:18px;text-align:center}
+.card{background:#fff;border:1px solid #dfe7e5;border-radius:18px;padding:32px 22px;max-width:480px;width:100%}
+.ok{width:64px;height:64px;border-radius:50%;background:#d7f0ec;color:#0f766e;font-size:34px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+h1{font-size:24px;margin:0 0 10px;color:#0c1420}
+p{color:#566273;margin:0 0 12px;font-size:15.5px}
+.box{background:#d7f0ec;color:#0b5a54;border-radius:12px;padding:12px 14px;font-weight:700;font-size:14.5px;margin-top:16px}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="ok">✓</div>
+  <h1>Pagamento recebido!</h1>
+  <p>Obrigado por comprar o Psicologia Visual. Seu acesso chega por e-mail em instantes.</p>
+  <p>Se for Pix ou cartão, costuma chegar em poucos minutos. Boleto libera depois da compensação.</p>
+  <div class="box">Não achou o e-mail? Olhe a caixa de spam e a aba Promoções.</div>
+</main>
+<script>
+// Meta Pixel: use o MESMO ID da página de vendas. Vazio = desligado.
+var PIXEL_ID='';
+// Valores por plano: obrigado.html?p=basico | completo | popup
+var VALORES={basico:14.90,completo:24.90,popup:19.90};
+var p=new URLSearchParams(location.search).get('p');
+if(PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',PIXEL_ID);fbq('track','PageView');
+if(VALORES[p]){
+  // Evita contar de novo se a pessoa recarregar a página
+  if(!sessionStorage.getItem('pv_purchase')){
+    fbq('track','Purchase',{value:VALORES[p],currency:'BRL',content_name:'Psicologia Visual '+p});
+    sessionStorage.setItem('pv_purchase','1');
+  }
+}}
+</script>
+</body>
+</html>

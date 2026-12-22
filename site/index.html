@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psicologia Visual | 220 mapas ilustrados dos transtornos mentais</title>
+<meta name="claude:search" content="Página de vendas em português do Psicologia Visual, um PDF com 220 mapas ilustrados de transtornos mentais, um por página, para estudantes de Psicologia, Medicina e Enfermagem. Tem contador, comparação, anatomia de um mapa, capítulos, bônus, planos Básico e Completo, garantia e perguntas frequentes.">
+<meta name="description" content="220 transtornos mentais em mapas ilustrados de uma página, na ordem do DSM-5-TR, com códigos da CID-10 e da CID-11, critérios resumidos e o bloco Não confunda com. Para Psicologia, Medicina e Enfermagem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!--
+  PSICOLOGIA VISUAL: página de vendas pronta (22/12/2026). O que falta ligar:
+  1. CHECKOUT: os 3 botões de compra estão com "COLOQUE-AQUI-..." no lugar do link.
+     Procure por COLOQUE-AQUI e troque pelo link do seu checkout:
+       Básico R$ 14,90 (botão QUERO SÓ OS MAPAS), Completo R$ 24,90 (botão QUERO O COMPLETO)
+       e Completo R$ 19,90 (botão Sim do popup que abre quando clicam no Básico).
+     Os outros botões da página levam até a seção dos planos (#oferta) de propósito.
+  2. PIXEL: preencha PIXEL_ID no fim da página com o ID do seu Pixel da Meta.
+  3. Prova social: não há depoimentos nem número de alunos. Só colocar com prints reais.
+  4. Garantia de 7 dias (a original em inglês dá 30). Ajuste no texto se mudar.
+  5. NÃO ligar anúncio sem os PDFs prontos e revisados (critérios, códigos CID e remédios).
+-->
+<script>
+  // Enquanto a imagem não existe em images/, mostra uma caixa com a descrição (alt).
+  function ph(img){
+    var d=document.createElement('div');
+    d.className='ph';
+    d.style.aspectRatio=(img.getAttribute('width')||4)+'/'+(img.getAttribute('height')||3);
+    d.innerHTML='<span>🖼️ '+(img.getAttribute('data-ph')||img.alt||'imagem')+'</span>';
+    img.replaceWith(d);
+  }
+</script>
+<style>
+  :root{
+    --ink:#16202e;
+    --ink-2:#0c1420;
+    --muted:#566273;
+    --teal:#0f766e;
+    --teal-dark:#0b5a54;
+    --teal-light:#d7f0ec;
+    --coral:#f0533f;
+    --coral-dark:#d23d2a;
+    --sun:#ffd166;
+    --bg:#f3f7f6;
+    --card:#ffffff;
+    --line:#dfe7e5;
+    --red-soft:#fdecea;
+  }
+  *{box-sizing:border-box;min-width:0;}
+  html,body{overflow-x:hidden;max-width:100%;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55;}
+  img{max-width:100%;height:auto;display:block;}
+  h1,h2,h3,h4{margin:0;line-height:1.2;color:var(--ink-2);}
+  .wrap{max-width:920px;margin:0 auto;padding:0 18px;}
+  section{padding:46px 0;text-align:center;}
+  .eyebrow{display:inline-block;background:var(--teal-light);color:var(--teal-dark);font-weight:800;font-size:12.5px;border-radius:999px;padding:6px 14px;margin-bottom:12px;}
+  h2{font-size:25px;font-weight:800;margin:0 auto 10px;max-width:680px;}
+  .sub{color:var(--muted);font-weight:500;font-size:15.5px;max-width:620px;margin:0 auto 26px;}
+  @media(max-width:400px){h2{font-size:22px;}}
+
+  /* barra do contador */
+  .topbar{position:sticky;top:0;z-index:50;background:var(--ink-2);color:#fff;text-align:center;padding:9px 12px;font-weight:700;font-size:13px;}
+  .topbar b{display:inline-block;background:var(--coral);border-radius:6px;padding:1px 8px;margin-left:6px;font-variant-numeric:tabular-nums;}
+
+  /* topo */
+  .hero{padding-top:28px;}
+  .marca{font-weight:800;color:var(--teal-dark);font-size:14px;margin-bottom:14px;}
+  h1{font-size:30px;font-weight:800;line-height:1.15;max-width:720px;margin:0 auto 14px;}
+  h1 .num{color:var(--teal);background:linear-gradient(transparent 62%,var(--sun) 62%);padding:0 3px;}
+  @media(max-width:400px){h1{font-size:25px;}}
+  .hero .sub{margin-bottom:18px;}
+  .hero .sub b{color:var(--ink);}
+  .selos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 18px;}
+  .selos span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:700;color:var(--ink);}
+  .promo{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:16px;}
+  .promo .pct{background:var(--coral);color:#fff;border-radius:6px;padding:2px 8px;font-weight:800;}
+  .hero-img{max-width:540px;width:100%;margin:0 auto 22px;border-radius:16px;}
+  .cta{display:block;background:var(--coral);color:#fff;text-align:center;font-weight:800;padding:18px 20px;border-radius:14px;text-decoration:none;font-size:16.5px;margin:0 auto;max-width:520px;box-shadow:0 10px 22px rgba(240,83,63,.32);border:0;cursor:pointer;width:100%;font-family:inherit;}
+  .cta:hover{background:var(--coral-dark);}
+  .cta-nota{font-size:12.5px;color:var(--muted);margin:12px auto 0;max-width:440px;}
+
+  /* dores */
+  .dores{display:grid;gap:12px;max-width:620px;margin:0 auto 22px;}
+  .dor{background:var(--card);border-radius:14px;padding:16px 18px;box-shadow:0 2px 10px rgba(12,20,32,.06);}
+  .dor .x{width:30px;height:30px;border-radius:50%;background:var(--red-soft);color:var(--coral-dark);font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;}
+  .dor h3{font-size:16px;margin-bottom:4px;}
+  .dor p{margin:0;font-size:14px;color:var(--muted);}
+  .fecho{font-weight:700;font-size:16px;max-width:560px;margin:0 auto;}
+  .fecho b{color:var(--teal);}
+
+  /* comparação */
+  .comp{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);max-width:760px;margin:0 auto;}
+  @media(min-width:700px){.comp{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}}
+  .comp>div{border-radius:16px;padding:22px 18px;}
+  .comp .antes{background:#e9ecef;}
+  .comp .depois{background:var(--teal);color:#fff;}
+  .comp h3{font-size:14px;font-weight:800;margin-bottom:12px;}
+  .comp .depois h3{color:#fff;}
+  .comp ul{list-style:none;padding:0;margin:0;}
+  .comp li{font-size:14.5px;padding:9px 0;border-top:1px solid rgba(0,0,0,.08);}
+  .comp .depois li{border-color:rgba(255,255,255,.2);}
+  .comp .antes li:before{content:"✕ ";color:var(--coral-dark);font-weight:800;}
+  .comp .depois li:before{content:"✓ ";color:var(--sun);font-weight:800;}
+
+  /* exemplo de mapa feito em HTML */
+  .mapa{background:var(--card);border-radius:18px;box-shadow:0 8px 30px rgba(12,20,32,.12);max-width:640px;margin:0 auto 26px;overflow:hidden;text-align:left;}
+  .mapa .cab{background:var(--ink-2);color:#fff;padding:14px 18px;text-align:center;}
+  .mapa .cab small{display:block;color:#9fb3c8;font-size:11.5px;font-weight:600;margin-bottom:2px;}
+  .mapa .cab h3{color:#fff;font-size:19px;}
+  .mapa .codigos{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:8px;}
+  .mapa .codigos span{background:rgba(255,255,255,.12);border-radius:6px;padding:2px 8px;font-size:11.5px;font-weight:700;}
+  .mapa .grade{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:14px;}
+  @media(min-width:560px){.mapa .grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}}
+  .bloco{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:13px;color:var(--ink);}
+  .bloco b.t{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--teal-dark);margin-bottom:4px;}
+  .bloco b.t i{font-style:normal;width:20px;height:20px;border-radius:50%;background:var(--teal);color:#fff;font-size:11px;display:inline-flex;align-items:center;justify-content:center;flex:none;}
+  .bloco ul{margin:0;padding-left:16px;}
+  .bloco.alerta{background:#fff7e0;border-color:#f3d98b;}
+  .bloco.alerta b.t{color:#8a5a00;}
+  .bloco.alerta b.t i{background:#d99a00;}
+  .bloco.largo{grid-column:1/-1;}
+  .mapa .rodape{font-size:11px;color:var(--muted);text-align:center;padding:0 14px 14px;}
+
+  .anatomia{list-style:none;padding:0;margin:0 auto;max-width:620px;display:grid;gap:8px;}
+  .anatomia li{background:var(--card);border-radius:12px;padding:12px 14px;font-size:14.5px;box-shadow:0 2px 8px rgba(12,20,32,.05);}
+  .anatomia li b{color:var(--teal-dark);}
+
+  /* benefícios */
+  .ben-grid{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);margin:0 auto;max-width:760px;}
+  @media(min-width:640px){.ben-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  .ben{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(12,20,32,.06);}
+  .ben .ic{font-size:26px;margin-bottom:4px;}
+  .ben h3{font-size:16px;margin-bottom:4px;}
+  .ben p{margin:0;font-size:14px;color:var(--muted);}
+
+  /* capítulos */
+  .caps{display:grid;gap:8px;max-width:640px;margin:0 auto 20px;}
+  .cap{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:12px;padding:10px 12px;text-align:left;box-shadow:0 2px 8px rgba(12,20,32,.05);}
+  .cap .n{flex:none;width:30px;height:30px;border-radius:8px;background:var(--teal-light);color:var(--teal-dark);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;}
+  .cap .nome{flex:1;font-size:14px;font-weight:600;line-height:1.3;}
+  .cap .q{flex:none;font-size:12.5px;font-weight:800;color:var(--teal);white-space:nowrap;}
+  .formatos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;}
+  .formatos span{background:var(--ink-2);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;}
+
+  /* página real */
+  .real{display:block;max-width:820px;margin:0 auto;border-radius:14px;overflow:hidden;box-shadow:0 8px 26px rgba(12,20,32,.14);background:#fff;}
+  .real img{width:100%;}
+
+  /* para quem é */
+  .cursos{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);max-width:760px;margin:0 auto 20px;}
+  @media(min-width:700px){.cursos{grid-template-columns:repeat(3,minmax(0,1fr));}}
+  .curso{background:var(--card);border-radius:14px;padding:18px;border-top:4px solid var(--teal);box-shadow:0 2px 10px rgba(12,20,32,.06);}
+  .curso h3{font-size:17px;margin-bottom:4px;}
+  .curso p{margin:0;font-size:14px;color:var(--muted);}
+  .checks{list-style:none;padding:0;margin:0 auto;max-width:560px;}
+  .checks li{font-size:14.5px;padding:10px 0;border-bottom:1px solid var(--line);}
+  .checks li:before{content:"✓ ";color:var(--teal);font-weight:800;}
+
+  /* bônus */
+  .bonus{background:var(--card);border-radius:16px;padding:18px;margin:0 auto 14px;max-width:680px;box-shadow:0 2px 10px rgba(12,20,32,.06);}
+  .bonus .img{max-width:190px;margin:0 auto 12px;}
+  .bonus .img img{border-radius:8px;box-shadow:0 4px 12px rgba(12,20,32,.12);}
+  .bonus .tag{display:inline-block;background:var(--sun);color:var(--ink-2);font-size:11.5px;font-weight:800;border-radius:999px;padding:3px 10px;margin-bottom:6px;}
+  .bonus h3{font-size:17px;margin-bottom:6px;}
+  .bonus p{margin:0 0 8px;font-size:14px;color:var(--muted);}
+  .bonus .val{font-size:13px;font-weight:800;color:var(--teal);}
+  .bonus .val s{color:var(--muted);font-weight:600;}
+
+  /* planos */
+  .planos{display:flex;flex-direction:column;gap:22px;max-width:430px;margin:0 auto;}
+  .plano{background:var(--card);border-radius:18px;padding:24px 20px;border:2px solid var(--line);box-shadow:0 4px 16px rgba(12,20,32,.07);position:relative;}
+  .plano.top{border-color:var(--teal);box-shadow:0 10px 30px rgba(15,118,110,.2);}
+  .plano.top:before{content:"⭐ MAIS ESCOLHIDO";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--teal);color:#fff;font-size:11.5px;font-weight:800;padding:5px 12px;border-radius:999px;white-space:nowrap;}
+  .plano h3{font-size:18px;font-weight:800;margin:6px 0 4px;}
+  .plano .resumo{font-size:13.5px;color:var(--muted);margin:0 0 12px;}
+  .plano .img{max-width:300px;margin:0 auto 12px;}
+  .plano .img.capa{max-width:170px;}
+  .plano .img img{border-radius:8px;}
+  .inclui{list-style:none;padding:0;margin:0 0 16px;text-align:left;}
+  .inclui li{font-size:14px;padding:7px 0 7px 24px;position:relative;border-bottom:1px dashed var(--line);line-height:1.4;}
+  .inclui li:before{content:"✓";position:absolute;left:2px;color:var(--teal);font-weight:800;}
+  .inclui li.nao{color:#a3acb8;text-decoration:line-through;}
+  .inclui li.nao:before{content:"✕";color:#c3cad3;}
+  .plano .de{font-size:14px;color:var(--muted);}
+  .plano .de s{color:#98a2ae;}
+  .plano .por{font-size:40px;font-weight:800;color:var(--ink-2);line-height:1.1;margin:2px 0;}
+  .plano .unico{font-size:12.5px;font-weight:700;color:var(--teal-dark);margin-bottom:14px;}
+  .plano .cta{padding:15px;font-size:15.5px;}
+  .plano .cta.sec{background:var(--ink);box-shadow:none;}
+  .empurra{margin:-6px auto -4px;}
+  .empurra span{display:inline-block;background:var(--teal-light);color:var(--teal-dark);font-weight:800;font-size:13px;padding:9px 16px;border-radius:999px;}
+  .empurra div{color:var(--teal);font-size:20px;}
+  .nota-dig{font-size:12.5px;color:var(--muted);max-width:430px;margin:18px auto 0;}
+
+  /* como usar */
+  .passos{display:grid;gap:12px;grid-template-columns:minmax(0,1fr);max-width:760px;margin:0 auto;}
+  @media(min-width:700px){.passos{grid-template-columns:repeat(3,minmax(0,1fr));}}
+  .passo{background:var(--card);border-radius:14px;padding:20px 16px;box-shadow:0 2px 10px rgba(12,20,32,.06);}
+  .passo .n{width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;}
+  .passo h3{font-size:16px;margin-bottom:4px;}
+  .passo p{margin:0;font-size:14px;color:var(--muted);}
+
+  /* garantia */
+  .garantia{background:var(--ink-2);color:#e6edf3;border-radius:18px;padding:32px 22px;max-width:680px;margin:0 auto;}
+  .selo{width:120px;height:120px;border-radius:50%;margin:0 auto 14px;background:radial-gradient(circle,var(--sun) 0 58%,#e8b53a 59% 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--ink-2);}
+  .selo b{font-size:40px;line-height:1;}
+  .selo span{font-size:11px;font-weight:800;}
+  .garantia h3{color:#fff;font-size:22px;margin-bottom:8px;}
+  .garantia p{margin:0;font-size:15px;}
+
+  .oferta-img{max-width:420px;width:100%;margin:6px auto 22px;border-radius:16px;}
+  /* pilha de valor */
+  .pilha{background:var(--card);border-radius:18px;padding:20px;max-width:560px;margin:0 auto 22px;box-shadow:0 4px 16px rgba(12,20,32,.08);}
+  .pilha .linha{display:flex;justify-content:space-between;gap:12px;text-align:left;font-size:14px;padding:9px 0;border-bottom:1px dashed var(--line);}
+  .pilha .linha span:last-child{flex:none;font-weight:700;color:var(--muted);white-space:nowrap;}
+  .pilha .linha em{font-style:normal;color:var(--teal);font-weight:800;margin-left:6px;}
+  .pilha .total{margin-top:14px;font-size:14px;color:var(--muted);}
+  .pilha .total s{font-weight:700;}
+  .pilha .hoje{font-size:13px;font-weight:800;color:var(--teal-dark);margin-top:10px;}
+  .pilha .preco{font-size:42px;font-weight:800;color:var(--ink-2);line-height:1.1;}
+
+  /* faq */
+  .faq{max-width:680px;margin:0 auto;text-align:left;}
+  details{background:var(--card);border-radius:12px;padding:15px 18px;margin-bottom:10px;box-shadow:0 2px 8px rgba(12,20,32,.05);}
+  summary{font-weight:700;font-size:15px;cursor:pointer;color:var(--ink-2);}
+  details p{font-size:14.5px;color:var(--muted);margin:10px 0 0;}
+
+  /* fechamento */
+  .final{background:var(--teal);color:#fff;padding:48px 18px;text-align:center;}
+  .final h2{color:#fff;}
+  .final .sub{color:#d7f0ec;}
+  .final ul{list-style:none;padding:0;margin:0 auto 22px;max-width:480px;text-align:left;}
+  .final li{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.2);font-size:14.5px;}
+  .final li:before{content:"✓ ";color:var(--sun);font-weight:800;}
+  .final .de{color:#d7f0ec;font-size:14px;}
+  .final .preco{font-size:44px;font-weight:800;line-height:1.1;margin-bottom:4px;}
+  .final .unico{font-size:12.5px;font-weight:700;color:#d7f0ec;margin-bottom:18px;}
+
+  footer{background:var(--ink-2);color:#8d9bab;padding:30px 18px 90px;font-size:12px;line-height:1.6;text-align:center;}
+  footer b{color:#cfd8e2;}
+
+  .ph{background:repeating-linear-gradient(45deg,#e7efed,#e7efed 12px,#dde8e5 12px,#dde8e5 24px);border:2px dashed #a9c4bf;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:14px;text-align:center;width:100%;margin:0 auto;color:#3f5f5a;font-size:12.5px;font-weight:700;line-height:1.4;}
+
+  /* popup */
+  .pop{display:none;position:fixed;inset:0;background:rgba(12,20,32,.65);z-index:999;align-items:center;justify-content:center;padding:18px;}
+  .pop.show{display:flex;}
+  .pop-box{background:var(--card);border-radius:18px;max-width:400px;width:100%;padding:28px 20px 20px;text-align:center;position:relative;max-height:92vh;overflow:auto;}
+  .pop-x{position:absolute;top:8px;right:8px;width:40px;height:40px;border:0;border-radius:50%;background:var(--bg);font-size:22px;cursor:pointer;color:var(--ink);}
+  .pop-box h3{font-size:21px;margin:0 30px 10px;}
+  .pop-box p{font-size:14.5px;color:var(--muted);margin:0 0 12px;}
+  .pop-box .de{font-size:14px;color:var(--muted);}
+  .pop-box .por{font-size:38px;font-weight:800;color:var(--coral);line-height:1.1;margin-bottom:14px;}
+  .pop-sim{display:block;background:var(--teal);color:#fff;font-weight:800;padding:16px;border-radius:12px;text-decoration:none;font-size:15.5px;margin-bottom:8px;}
+  .pop-nao{display:block;width:100%;background:none;border:0;color:var(--muted);text-decoration:underline;font-size:14px;padding:10px;cursor:pointer;font-family:inherit;}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+</style>
+</head>
+<body>
+
+<div class="topbar">Preço de lançamento · a oferta termina em <b id="relogio">10:00</b></div>
+
+<div class="wrap">
+
+  <!-- 1. TOPO -->
+  <section class="hero">
+    <div class="marca">🧠 Psicologia Visual · na ordem do DSM-5-TR</div>
+    <h1>Se você aprende vendo: <span class="num">220 mapas dos transtornos mentais</span> para parar de confundir sintomas e critérios</h1>
+    <p class="sub">Cada transtorno em <b>uma página ilustrada</b>: sintomas principais, critérios resumidos, o bloco <b>"Não confunda com"</b> e um retrato clínico. Chegue na prova de Psicopatologia ou de Psiquiatria com tudo organizado num lugar só.</p>
+    <div class="selos"><span>⚡ Acesso imediato</span><span>💳 Pagamento único</span><span>🛡️ Garantia de 7 dias</span></div>
+    <div class="promo">Promoção desta semana <span class="pct">−81%</span></div>
+    <img class="hero-img" src="images/hero-mockup.webp" alt="Psicologia Visual: 220 mapas dos transtornos mentais, com o caderno, o tablet e as capas dos bônus" width="1200" height="672" fetchpriority="high" onerror="ph(this)">
+    <a href="#oferta" class="cta">🔒 QUERO MEUS MAPAS AGORA →</a>
+    <p class="cta-nota">PDF para celular, tablet e computador · para imprimir · 220 mapas + 6 bônus · acesso imediato</p>
+  </section>
+
+  <!-- 2. DORES -->
+  <section>
+    <span class="eyebrow">Isso acontece quando você estuda?</span>
+    <h2>Não é falta de estudo. É o material que não está te ajudando.</h2>
+    <p class="sub">Se você se reconhece em pelo menos uma dessas, os mapas foram feitos para você.</p>
+    <div class="dores">
+      <div class="dor"><div class="x">✕</div><h3>Você confunde transtornos parecidos</h3><p>Depressão e luto, pânico e ansiedade generalizada, bipolar e TDAH: na hora da prova, você não sabe qual é qual.</p></div>
+      <div class="dor"><div class="x">✕</div><h3>Suas anotações estão espalhadas</h3><p>Caderno, foto do quadro, PDF solto no celular. Você passa mais tempo procurando do que estudando.</p></div>
+      <div class="dor"><div class="x">✕</div><h3>Você lê parágrafos enormes e nada fica</h3><p>Você aprende vendo, mas só tem blocos de texto na sua frente.</p></div>
+      <div class="dor"><div class="x">✕</div><h3>Você decora os critérios e esquece em uma semana</h3><p>Repetir de cabeça não é a mesma coisa que entender.</p></div>
+      <div class="dor"><div class="x">✕</div><h3>A prova é amanhã e você não sabe por onde começar</h3><p>São 20 capítulos e só uma noite pela frente.</p></div>
+    </div>
+    <p class="fecho">Não falta capacidade. Falta ver tudo organizado, <b>um transtorno por página</b>.</p>
+  </section>
+
+  <!-- 3. COMPARAÇÃO -->
+  <section>
+    <span class="eyebrow">Por que parece tão difícil</span>
+    <h2>Estudar com anotações x estudar com mapas</h2>
+    <div class="comp">
+      <div class="antes">
+        <h3>ANOTAÇÕES E O MANUAL</h3>
+        <ul>
+          <li>Mais de 900 páginas de manual que você nunca termina de ler.</li>
+          <li>Cada transtorno estudado sozinho: ninguém diz com o que ele se confunde.</li>
+          <li>Parágrafos longos, critérios decorados e nenhum caso para treinar.</li>
+          <li>Na véspera da prova, você não sabe o que revisar primeiro.</li>
+        </ul>
+      </div>
+      <div class="depois">
+        <h3>PSICOLOGIA VISUAL</h3>
+        <ul>
+          <li>220 transtornos, cada um em uma página ilustrada.</li>
+          <li>"Não confunda com" em todos os mapas, mais 48 comparações lado a lado.</li>
+          <li>Critérios resumidos, uma regra para lembrar e um retrato clínico em cada mapa.</li>
+          <li>Uma Revisão Expressa de 20 páginas para a noite antes da prova.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ANATOMIA DE UM MAPA -->
+  <section>
+    <span class="eyebrow">Assim é cada mapa</span>
+    <h2>Um transtorno, uma página, sempre na mesma ordem</h2>
+    <p class="sub">Sua memória encontra cada informação sempre no mesmo lugar. É por isso que a revisão fica rápida.</p>
+
+    <div class="mapa" aria-label="Exemplo de mapa: Transtorno Depressivo Maior">
+      <div class="cab">
+        <small>Capítulo 4 · Transtornos Depressivos · exemplo resumido</small>
+        <h3>Transtorno Depressivo Maior</h3>
+        <div class="codigos"><span>CID-10: F32 (episódio) · F33 (recorrente)</span><span>CID-11: 6A70 · 6A71</span></div>
+      </div>
+      <div class="grade">
+        <div class="bloco"><b class="t"><i>3</i>Definição</b>Humor deprimido ou perda de interesse e prazer na maior parte do dia, quase todos os dias, com prejuízo na vida da pessoa.</div>
+        <div class="bloco"><b class="t"><i>5</i>Critérios resumidos</b>5 ou mais de 9 sintomas, por pelo menos 2 semanas. Um deles tem que ser humor deprimido ou anedonia.</div>
+        <div class="bloco alerta largo"><b class="t"><i>7</i>Não confunda com</b>
+          <ul>
+            <li><b>Luto:</b> a tristeza vem em ondas ligadas à perda, e a autoestima costuma ficar preservada.</li>
+            <li><b>Transtorno bipolar:</b> já houve episódio de mania ou de hipomania.</li>
+            <li><b>Transtorno depressivo persistente:</b> quadro crônico, com humor deprimido por 2 anos ou mais.</li>
+          </ul>
+        </div>
+        <div class="bloco"><b class="t"><i>9</i>Regra para lembrar</b>Sem humor deprimido e sem anedonia, não é episódio depressivo maior.</div>
+        <div class="bloco"><b class="t"><i>10</i>Primeira linha (orientativo)</b>Psicoterapia (como a TCC) e/ou antidepressivo ISRS, conforme a gravidade.</div>
+      </div>
+      <p class="rodape">Recorte de 5 dos 11 blocos. O mapa completo ainda traz o mapa mental ilustrado, sintomas, início e curso, retrato clínico e autoteste.</p>
+    </div>
+
+    <ol class="anatomia">
+      <li><b>1. Mapa mental:</b> o transtorno no centro, com uma ilustração, e todos os blocos ligados em volta.</li>
+      <li><b>2. Códigos da CID-10 e da CID-11</b> para localizar o transtorno nas duas classificações.</li>
+      <li><b>3. Definição em uma linha:</b> o que é, sem rodeios.</li>
+      <li><b>4. Sintomas principais</b> em tópicos curtos.</li>
+      <li><b>5. Critérios resumidos,</b> com a duração e o número de sintomas.</li>
+      <li><b>6. Início e curso:</b> quando começa e como evolui.</li>
+      <li><b>7. "Não confunda com":</b> os transtornos parecidos e o detalhe que separa um do outro.</li>
+      <li><b>8. Retrato clínico</b> para reconhecer o quadro na prática.</li>
+      <li><b>9. Para lembrar:</b> a regra ou o macete que salva na prova.</li>
+      <li><b>10. Tratamento de primeira linha</b> (orientativo).</li>
+      <li><b>11. Autoteste rápido:</b> 3 perguntas com resposta para provar que você aprendeu.</li>
+    </ol>
+  </section>
+
+  <!-- 5. BENEFÍCIOS -->
+  <section>
+    <span class="eyebrow">Com o Psicologia Visual</span>
+    <h2>O que muda já na primeira revisão</h2>
+    <div class="ben-grid">
+      <div class="ben"><div class="ic">⚖️</div><h3>Você separa os parecidos</h3><p>Cada mapa mostra o detalhe exato que diferencia um transtorno do outro.</p></div>
+      <div class="ben"><div class="ic">🗂️</div><h3>Tudo num lugar só</h3><p>220 mapas na ordem do DSM-5-TR, com índice por capítulo.</p></div>
+      <div class="ben"><div class="ic">⏱️</div><h3>Você revisa em minutos</h3><p>Uma página por transtorno e 20 páginas de Revisão Expressa para a véspera.</p></div>
+      <div class="ben"><div class="ic">🩺</div><h3>Você resolve casos clínicos</h3><p>Um retrato clínico em cada mapa e 60 casos resolvidos com o raciocínio passo a passo.</p></div>
+      <div class="ben"><div class="ic">🧠</div><h3>Você fixa em vez de decorar</h3><p>Regras para lembrar e 220 flashcards para guardar o que importa.</p></div>
+      <div class="ben"><div class="ic">✅</div><h3>Você chega preparado ao estágio</h3><p>Roteiro do exame do estado mental e modelo de anamnese para não travar.</p></div>
+    </div>
+  </section>
+
+  <!-- 6. CAPÍTULOS -->
+  <section>
+    <span class="eyebrow">O que tem dentro</span>
+    <h2>220 mapas em 20 capítulos que seguem o DSM-5-TR</h2>
+    <p class="sub">Um transtorno por folha, com índice por capítulo.</p>
+    <div class="caps" id="caps"></div>
+    <div class="formatos"><span>📱 Celular</span><span>💻 Tablet</span><span>🖥️ Computador</span><span>🖨️ Para imprimir</span></div>
+  </section>
+
+  <!-- 7. PÁGINAS REAIS -->
+  <section>
+    <span class="eyebrow">Veja por dentro</span>
+    <h2>Uma página real do material</h2>
+    <p class="sub">Mapa 2.05: Esquizofrenia. Toque na imagem para ver em tamanho grande.</p>
+    <a class="real" href="images/pagina-esquizofrenia.webp" target="_blank" rel="noopener"><img src="images/pagina-esquizofrenia.webp" alt="Página real do material: mapa da esquizofrenia, com sintomas-chave, critérios centrais, início e curso, não confunda com, retrato clínico, lembre-se e autoteste" width="1400" height="981" loading="lazy" onerror="ph(this)"></a>
+    <p class="cta-nota">Capítulo 2 · Espectro da Esquizofrenia e Outros Transtornos Psicóticos</p>
+  </section>
+
+  <!-- 8. PARA QUEM É -->
+  <section>
+    <span class="eyebrow">É para você?</span>
+    <h2>Feito para quem estuda Psicologia, Medicina e Enfermagem</h2>
+    <div class="cursos">
+      <div class="curso"><h3>🎓 Psicologia</h3><p>Você está cursando Psicopatologia ou a área clínica e precisa entender, não só decorar.</p></div>
+      <div class="curso"><h3>🩺 Medicina</h3><p>Psiquiatria é só mais uma entre tantas matérias e você não tem tempo de ler o manual inteiro.</p></div>
+      <div class="curso"><h3>💉 Enfermagem</h3><p>Você está em Saúde Mental e precisa reconhecer transtornos, sinais e remédios de bater o olho.</p></div>
+    </div>
+    <ul class="checks">
+      <li>Você sabe a teoria, mas trava quando aparece um caso clínico.</li>
+      <li>Você quer dar conta de Psiquiatria sem ler mais de 900 páginas.</li>
+      <li>Você vai começar o estágio ou o internato e não quer dar branco na frente do paciente.</li>
+      <li>Psicofarmacologia não entra na cabeça: você mistura classes, mecanismos e efeitos colaterais.</li>
+      <li>Você estuda cada transtorno isolado e não enxerga a relação entre eles.</li>
+    </ul>
+  </section>
+
+  <!-- 9. BÔNUS -->
+  <section>
+    <span class="eyebrow">Só no Plano Completo</span>
+    <h2>6 bônus para aplicar o que você estuda</h2>
+    <div id="bonus"></div>
+  </section>
+
+  <!-- 10. PLANOS -->
+  <section id="oferta" style="scroll-margin-top:50px;">
+    <span class="eyebrow">Seu acesso</span>
+    <h2>Escolha o seu plano</h2>
+    <p class="sub">O preço de lançamento fica reservado enquanto o contador estiver rodando.</p>
+    <div class="planos">
+      <div class="plano">
+        <h3>PLANO BÁSICO</h3>
+        <p class="resumo">Os 220 mapas, sem os bônus</p>
+        <div class="img capa"><img src="images/mockup-basico.webp" alt="Plano Básico: capa do Psicologia Visual, os 220 mapas" width="283" height="475" loading="lazy" onerror="ph(this)"></div>
+        <ul class="inclui" id="incluiBasico"></ul>
+        <div class="de">De <s>R$ 47,00</s> por</div>
+        <div class="por">R$ 14,90</div>
+        <div class="unico">PAGAMENTO ÚNICO · SEM MENSALIDADE</div>
+        <a href="COLOQUE-AQUI-O-LINK-DO-CHECKOUT-BASICO-14-90" data-checkout id="ctaBasico" class="cta sec">QUERO SÓ OS MAPAS</a>
+      </div>
+      <div class="empurra"><span>A maioria escolhe o Completo: 6 bônus por só R$ 10 a mais</span><div>↓</div></div>
+      <div class="plano top">
+        <h3>PLANO COMPLETO</h3>
+        <p class="resumo">Os 220 mapas + os 6 bônus</p>
+        <div class="img"><img src="images/mockup-completo.webp" alt="Plano Completo: capa do Psicologia Visual e as capas dos 6 bônus" width="900" height="674" loading="lazy" onerror="ph(this)"></div>
+        <ul class="inclui" id="incluiCompleto"></ul>
+        <div class="de">De <s>R$ 132,00</s> por</div>
+        <div class="por">R$ 24,90</div>
+        <div class="unico">PAGAMENTO ÚNICO · SEM MENSALIDADE</div>
+        <a href="COLOQUE-AQUI-O-LINK-DO-CHECKOUT-COMPLETO-24-90" data-checkout class="cta">🔒 QUERO O COMPLETO →</a>
+      </div>
+    </div>
+    <p class="nota-dig">Produto 100% digital, em PDF. Nada é enviado pelo correio. Você recebe o acesso por e-mail logo após a confirmação do pagamento.</p>
+  </section>
+
+  <!-- 11. COMO USAR -->
+  <section>
+    <span class="eyebrow">Como usar</span>
+    <h2>Do download ao dia da prova</h2>
+    <div class="passos">
+      <div class="passo"><div class="n">1</div><h3>Baixe em 1 minuto</h3><p>Os PDFs chegam no seu e-mail logo após o pagamento: versão para IMPRIMIR (deitada) e versão para CELULAR (em pé).</p></div>
+      <div class="passo"><div class="n">2</div><h3>Um mapa, 3 minutos</h3><p>Abra o capítulo que você está estudando, leia o mapa do centro para fora e faça o autoteste de 3 perguntas.</p></div>
+      <div class="passo"><div class="n">3</div><h3>Treine e revise</h3><p>Resolva os casos clínicos do capítulo e, na véspera, passe pela Revisão Expressa.</p></div>
+    </div>
+  </section>
+
+  <!-- 12. GARANTIA -->
+  <section>
+    <div class="garantia">
+      <div class="selo"><b>7</b><span>DIAS</span></div>
+      <h3>Garantia de 7 dias: o risco é zero</h3>
+      <p>Baixe tudo e use para estudar. Se em até 7 dias depois da compra você achar que não é para você, é só pedir o reembolso e devolvemos 100% do valor. Sem perguntas.</p>
+    </div>
+  </section>
+
+  <!-- 13. PILHA DE VALOR -->
+  <section>
+    <h2>Tudo o que você leva hoje no Completo</h2>
+    <img class="oferta-img" src="images/oferta-completa.webp" alt="Os mapas no tablet e no caderno, a capa do Psicologia Visual e as capas dos bônus" width="800" height="1429" loading="lazy" onerror="ph(this)">
+    <div class="pilha">
+      <div id="pilha"></div>
+      <div class="total">Valor total: <s>R$ 132,00</s></div>
+      <div class="hoje">HOJE VOCÊ LEVA TUDO POR</div>
+      <div class="preco">R$ 24,90</div>
+      <div class="unico" style="font-size:12.5px;font-weight:700;color:var(--teal-dark);margin-bottom:16px;">PAGAMENTO ÚNICO · SEM MENSALIDADE</div>
+      <a href="#oferta" class="cta">🔒 QUERO MEUS MAPAS AGORA →</a>
+    </div>
+  </section>
+
+  <!-- PROVA SOCIAL: só com números e prints REAIS de compradores do Brasil. Não usar o "+10.000" da versão em inglês. -->
+
+  <!-- 14. PERGUNTAS -->
+  <section>
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details><summary>Eu já tenho o manual e minhas anotações. Por que eu precisaria disso?</summary><p>O manual é para consultar. Os mapas são para estudar e revisar: cada transtorno numa página, com o que ele confunde, o retrato clínico e uma regra para lembrar. É o que falta para a prova e para o estágio.</p></details>
+      <details><summary>Está atualizado?</summary><p>Sim. Os mapas seguem a organização do DSM-5-TR, a revisão de 2022 do manual, e trazem os códigos da CID-10 e da CID-11, que são as classificações usadas no Brasil.</p></details>
+      <details><summary>Serve para Psicologia ou só para Medicina?</summary><p>Serve para os três cursos: Psicologia, Medicina e Enfermagem. Também ajuda quem está se preparando para residência e concursos da área da saúde mental.</p></details>
+      <details><summary>Dá para ler no celular? Dá para imprimir?</summary><p>Sim. Você recebe duas versões: uma para imprimir, com as páginas deitadas, e outra feita para ler no celular, com as páginas em pé. Também abre no tablet e no computador.</p></details>
+      <details><summary>Qual a diferença entre o Básico e o Completo?</summary><p>O Básico traz os 220 mapas. O Completo traz os 220 mapas e os 6 bônus: diagnóstico diferencial, exame do estado mental, psicofarmacologia, 60 casos clínicos, revisão expressa e 220 flashcards.</p></details>
+      <details><summary>É barato demais. É bom mesmo?</summary><p>O preço é baixo porque é um material digital, sem impressão e sem frete. E você tem 7 dias de garantia para conferir tudo com calma.</p></details>
+      <details><summary>Não tenho tempo. Ainda vai me ajudar?</summary><p>Vai, porque foi feito justamente para isso: um mapa leva cerca de 3 minutos, e a Revisão Expressa resume cada capítulo em uma página.</p></details>
+      <details><summary>Substitui a faculdade ou uma avaliação clínica?</summary><p>Não. É material de estudo. O diagnóstico é feito por profissional habilitado, e os tratamentos dos mapas são só orientativos, não são prescrição.</p></details>
+      <details><summary>Como eu recebo?</summary><p>Por e-mail, logo após a confirmação do pagamento. Se não encontrar, confira a caixa de spam ou fale com o nosso suporte.</p></details>
+      <details><summary>O pagamento é único?</summary><p>Sim. Você paga uma vez e o material é seu. Não tem mensalidade nem assinatura.</p></details>
+      <details><summary>E se não for para mim?</summary><p>Você tem 7 dias de garantia. Se achar que não é para você, é só pedir o reembolso dentro do prazo e devolvemos 100% do valor.</p></details>
+    </div>
+  </section>
+
+</div>
+
+<!-- 15. FECHAMENTO -->
+<div class="final">
+  <h2>Pare de confundir transtornos. Comece a entender.</h2>
+  <p class="sub">Tudo o que você precisa para Psicopatologia e Psiquiatria, em mapas de uma página.</p>
+  <ul>
+    <li>220 mapas ilustrados em 20 capítulos, na ordem do DSM-5-TR</li>
+    <li>Mapas de Diagnóstico Diferencial (48 comparações)</li>
+    <li>Exame do Estado Mental e Anamnese</li>
+    <li>Mapas de Psicofarmacologia</li>
+    <li>60 Casos Clínicos Resolvidos</li>
+    <li>Revisão Expressa e 220 Flashcards</li>
+    <li>Acesso imediato por e-mail · celular, tablet, computador e impressão</li>
+    <li>Pagamento único e garantia de 7 dias</li>
+  </ul>
+  <div class="de">Valor total: <s>R$ 132,00</s></div>
+  <div class="preco">R$ 24,90</div>
+  <div class="unico">PAGAMENTO ÚNICO HOJE</div>
+  <a href="#oferta" class="cta" style="background:#fff;color:var(--teal-dark);box-shadow:none;">🔒 QUERO MEUS MAPAS AGORA →</a>
+</div>
+
+<footer>
+  <b>PSICOLOGIA VISUAL</b><br>
+  Material educativo de estudo. Os mockups são ilustrativos; as páginas mostradas são do produto.<br>
+  Não substitui a formação acadêmica, a avaliação de um profissional habilitado nem a prescrição de tratamento.<br><br>
+  DSM-5-TR é marca registrada da American Psychiatric Association (Associação Americana de Psiquiatria), que não tem nenhuma ligação com este material e não o endossa.<br><br>
+  Este site não tem nenhum vínculo com Facebook™, Instagram™, Google™ ou qualquer outra plataforma mencionada.<br>
+  Copyright © 2026 · Todos os direitos reservados.
+</footer>
+
+<!-- POPUP: quem clica no Básico recebe o Completo com desconto. Sem popup de saída, de propósito. -->
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="popTit">
+  <div class="pop-box">
+    <button type="button" class="pop-x" id="popX" aria-label="Fechar">&times;</button>
+    <h3 id="popTit">Espere! Leve os bônus junto 🎁</h3>
+    <p>O <b>Plano Completo</b> traz os 220 mapas e os 6 bônus: diagnóstico diferencial, psicofarmacologia, 60 casos clínicos, exame do estado mental, revisão expressa e flashcards.</p>
+    <div class="de">De <s>R$ 24,90</s> por</div>
+    <div class="por">R$ 19,90</div>
+    <a href="COLOQUE-AQUI-O-LINK-DO-CHECKOUT-COMPLETO-POPUP-19-90" data-checkout class="pop-sim" id="popSim">Sim, quero o Completo por R$ 19,90</a>
+    <button type="button" class="pop-nao" id="popNao">Não, quero só os mapas por R$ 14,90</button>
+  </div>
+</div>
+
+<script>
+{
+  const caps=[
+    ['Transtornos do Neurodesenvolvimento',16],
+    ['Espectro da Esquizofrenia e Outros Transtornos Psicóticos',11],
+    ['Transtorno Bipolar e Transtornos Relacionados',11],
+    ['Transtornos Depressivos',14],
+    ['Transtornos de Ansiedade',12],
+    ['Transtorno Obsessivo-Compulsivo e Transtornos Relacionados',9],
+    ['Transtornos Relacionados a Trauma e a Estressores',9],
+    ['Transtornos Dissociativos',5],
+    ['Transtorno de Sintomas Somáticos e Transtornos Relacionados',7],
+    ['Transtornos Alimentares',10],
+    ['Transtornos da Eliminação',2],
+    ['Transtornos do Sono-Vigília',14],
+    ['Disfunções Sexuais',8],
+    ['Disforia de Gênero',2],
+    ['Transtornos Disruptivos, do Controle de Impulsos e da Conduta',7],
+    ['Transtornos Relacionados a Substâncias e Transtornos Aditivos',24],
+    ['Transtornos Neurocognitivos',15],
+    ['Transtornos da Personalidade',13],
+    ['Transtornos Parafílicos',8],
+    ['Transtornos do Movimento Induzidos por Medicamentos e Outras Condições',23]
+  ];
+  document.getElementById('caps').innerHTML=caps.map((c,i)=>`<div class="cap"><span class="n">${i+1}</span><span class="nome">${c[0]}</span><span class="q">${c[1]} mapas</span></div>`).join('');
+
+  const bonus=[
+    ['Mapas de Diagnóstico Diferencial','48 comparações lado a lado: depressão x luto, pânico x ansiedade generalizada, bipolar tipo II x borderline, delirium x demência, TOC x personalidade obsessivo-compulsiva e outras, cada uma com o detalhe que cai na prova.','19,00','bonus-diferencial'],
+    ['Exame do Estado Mental e Anamnese','Para não travar na frente do paciente: o que observar em cada área do exame, como escrever no prontuário e um modelo de anamnese.','12,00','bonus-exame-mental'],
+    ['Mapas de Psicofarmacologia','15 famílias de remédios (antidepressivos, antipsicóticos, estabilizadores de humor, ansiolíticos, hipnóticos e medicamentos para TDAH): como agem, para que servem, principais efeitos colaterais e alertas.','17,00','bonus-psicofarmacologia'],
+    ['60 Casos Clínicos Resolvidos','Caso, perguntas, raciocínio e resposta, 3 por capítulo. Responda primeiro e depois compare: é assim que se treina para as questões de caso.','19,00','bonus-casos-clinicos'],
+    ['Revisão Expressa','Para a noite antes da prova: uma página por capítulo com os pontos que mais caem e as regras para lembrar. 20 capítulos em 20 páginas.','9,00','bonus-revisao-expressa'],
+    ['220 Flashcards de Revisão','Um cartão por transtorno: o nome na frente e os pontos-chave no verso. É só imprimir frente e verso e recortar.','9,00','bonus-flashcards']
+  ];
+  document.getElementById('bonus').innerHTML=bonus.map((b,i)=>`<div class="bonus"><div class="img"><img src="images/${b[3]}.webp" alt="Capa do bônus ${i+1}: ${b[0]}" width="460" height="699" loading="lazy" onerror="ph(this)"></div><span class="tag">BÔNUS #${i+1}</span><h3>${b[0]}</h3><p>${b[1]}</p><span class="val">Valor <s>R$ ${b[2]}</s> · GRÁTIS no Completo</span></div>`).join('');
+
+  const itensBonus=bonus.map(b=>'Bônus: '+b[0]);
+  document.getElementById('incluiBasico').innerHTML=['220 mapas em 20 capítulos','Versão para celular e versão para imprimir'].map(t=>`<li>${t}</li>`).join('')+itensBonus.map(t=>`<li class="nao">${t}</li>`).join('');
+  document.getElementById('incluiCompleto').innerHTML=['220 mapas em 20 capítulos','Versão para celular e versão para imprimir'].concat(itensBonus).map(t=>`<li>${t}</li>`).join('');
+
+  document.getElementById('pilha').innerHTML=[['Psicologia Visual: 220 mapas em 20 capítulos','R$ 47,00',false]].concat(bonus.map((b,i)=>[`Bônus #${i+1}: ${b[0]}`,'R$ '+b[2],true])).map(l=>`<div class="linha"><span>${l[0]}</span><span>${l[1]}${l[2]?'<em>GRÁTIS</em>':''}</span></div>`).join('');
+
+  // contador de 10 minutos (guarda o horário de fim na sessão, para não reiniciar a cada recarga)
+  const rel=document.getElementById('relogio');
+  let fim;
+  try{fim=+sessionStorage.getItem('pv_fim');}catch(e){}
+  if(!fim||fim<Date.now()){fim=Date.now()+600000;try{sessionStorage.setItem('pv_fim',fim);}catch(e){}}
+  const tic=()=>{let s=Math.max(0,Math.round((fim-Date.now())/1000));rel.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');};
+  tic();setInterval(tic,1000);
+
+  // popup do Completo mais barato
+  const pop=document.getElementById('pop');
+  const basico=document.getElementById('ctaBasico');
+  basico.addEventListener('click',e=>{e.preventDefault();pop.classList.add('show');});
+  document.getElementById('popNao').addEventListener('click',()=>{pop.classList.remove('show');location.href=basico.href;});
+  document.getElementById('popX').addEventListener('click',()=>pop.classList.remove('show'));
+  pop.addEventListener('click',e=>{if(e.target===pop)pop.classList.remove('show');});
+
+  // Leva os parâmetros do anúncio (utm_*, fbclid, sck...) até o checkout, sem mexer no plano.
+  const qs=new URLSearchParams(location.search);
+  if([...qs.keys()].length)document.querySelectorAll('a[data-checkout]').forEach(a=>{
+    try{const u=new URL(a.href);qs.forEach((v,k)=>{if(k!=='plano'&&!u.searchParams.has(k))u.searchParams.set(k,v)});a.href=u.toString();}catch(e){}
+  });
+}
+</script>
+
+<!-- Meta Pixel: coloque o ID do seu pixel em PIXEL_ID (vazio = pixel desligado) -->
+<script>
+var PIXEL_ID='';
+if(PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',PIXEL_ID);fbq('track','PageView');fbq('track','ViewContent',{content_name:'Psicologia Visual',currency:'BRL',value:24.90});
+// InitiateCheckout ao clicar em qualquer botão que leva ao checkout
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-checkout]');if(a)fbq('track','InitiateCheckout',{currency:'BRL'});});}
+</script>
+
+</body>
+</html>
